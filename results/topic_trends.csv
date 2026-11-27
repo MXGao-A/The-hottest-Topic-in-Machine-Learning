@@ -1,0 +1,21 @@
+topic,label,base,recent,change,npmi_insample,change_lo95,change_hi95,refit_similarity
+6,language / large / vision / scale,0.03028,0.07638,0.0461,0.13497,0.03311,0.05256,0.99451
+15,diffusion / generation / latent / video,0.02293,0.05709,0.03416,0.02704,-0.0108,0.04388,0.39472
+2,image / text / generation / classification,0.03174,0.05067,0.01893,0.10967,0.00573,0.04942,0.8434
+16,time / dynamic / series / transformer,0.05854,0.06678,0.00824,-0.05184,-0.00252,0.01894,0.84272
+19,training / pre / transformer / free,0.03233,0.04055,0.00822,-0.08195,-0.00969,0.01628,0.65699
+9,multi / task / agent / label,0.05175,0.05644,0.00468,-0.19321,0.00097,0.00839,0.99405
+18,supervised / self / object / detection,0.0584,0.06291,0.00451,0.13529,-0.00659,0.0093,0.87852
+7,data / augmentation / missing / federated,0.03334,0.03738,0.00404,-0.25495,-0.00037,0.00898,0.99283
+11,representation / visual / unsupervised / disentangled,0.04619,0.04641,0.00022,-0.04804,-0.00304,0.00553,0.98465
+5,graph / knowledge / embedding / clustering,0.04493,0.04214,-0.00279,-0.02624,-0.00736,0.0025,0.99476
+4,process / gaussian / markov / mixture,0.02808,0.02519,-0.00289,-0.11818,-0.00763,-0.00081,0.98988
+3,reinforcement / offline / policy / agent,0.0586,0.05272,-0.00588,0.03172,-0.01007,0.00129,0.99602
+12,optimization / convex / policy / stochastic,0.0496,0.04267,-0.00693,-0.01826,-0.01836,-0.00092,0.97922
+13,adversarial / generative / robustness / attack,0.05267,0.04482,-0.00785,0.02748,-0.0147,0.01446,0.55264
+10,bayesian / inference / variational / causal,0.04678,0.03708,-0.00969,0.00353,-0.01291,-0.00253,0.8395
+1,algorithm / optimal / online / bandit,0.05461,0.04266,-0.01195,0.13493,-0.02964,-0.00745,0.90698
+14,gradient / stochastic / descent / policy,0.05513,0.0383,-0.01683,0.06567,-0.0202,-0.00564,0.94564
+8,deep / network / generative / ensemble,0.04501,0.02639,-0.01861,-0.28035,-0.02455,-0.01357,0.99589
+17,kernel / robust / estimation / sparse,0.12314,0.10045,-0.02269,0.0481,-0.02811,0.01298,0.61369
+0,network / neural / recurrent / convolutional,0.07595,0.05298,-0.02297,-0.04466,-0.02741,-0.01826,0.99843

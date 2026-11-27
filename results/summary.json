@@ -1,0 +1,33 @@
+{
+  "data": "data/neurips_titles.csv",
+  "documents": 23835,
+  "years": [
+    1987,
+    2024
+  ],
+  "vocabulary": 1610,
+  "method": "nmf",
+  "topics": 20,
+  "recent_window": [
+    2022,
+    2024
+  ],
+  "base_window": [
+    2019,
+    2021
+  ],
+  "heldout_npmi_mean": -0.2706,
+  "insample_npmi_mean": -0.02,
+  "topic_diversity": 0.82,
+  "bootstrap_refits": 20,
+  "top_riser": {
+    "label": "language / large / vision / scale",
+    "base_share": 0.0303,
+    "recent_share": 0.0764,
+    "change_ci95": [
+      0.0331,
+      0.0526
+    ],
+    "refit_top_riser_agreement": 0.7
+  }
+}
